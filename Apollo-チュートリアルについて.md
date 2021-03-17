@@ -8,3 +8,9 @@ MakeMoney.TS プロジェクトとは
 https://apollographql-jp.com/makeMoneyTS/
   
 &emsp;--- なかなか面白い読み物です。
+
+当初、VSCode@MacOS で始めましたが、
+* * requireしたオブジェクトの"go to reference"が効かない
+のでVSCode@Windows10で同じことをやり、比較してみたくなったので、そうしているところです。
+（日付が自動でメタデータに入って、デフォルト右端に、とはならないものだろうか？）
+（そもそもマークダウンにメタデータって書けるの？書けないの？）
